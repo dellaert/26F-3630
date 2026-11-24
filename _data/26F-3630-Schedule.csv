@@ -23,9 +23,9 @@
 11,Nov,5,Thu,Duckiebot,Planning with RRTs,L21_DDRs_5_RRTs,5.5,,
 12,Nov,10,Tue,Duckiebot,Deep Learning,L22_DDRs_6_learning,5.6,,
 12,Nov,12,Thu,Vehicles,SE(2) and Ackermann steering,L23_Driving_1_SE2_Ackermann,6.1-6.2,Q5,
-13,Nov,17,Tue,Vehicles,LIDAR sensors,,,,"P5 due, P6: Vehicles"
-13,Nov,19,Thu,Vehicles,ICP and Pose SLAM,,,,
-14,Nov,24,Tue,Vehicles,,,,,
+13,Nov,17,Tue,Vehicles,LIDAR sensors,L24_Driving_2_LIDAR,6.3,,"P5 due, P6: Vehicles"
+13,Nov,19,Thu,Vehicles,ICP and Pose SLAM,L25_Driving_3_SLAM,6.4,,
+14,Nov,24,Tue,Vehicles,Planning and Learning,L26_Planning_and_Learning,6.5-6.6,,
 14,Nov,26,Thu,,Thanksgiving break,,,,
 15,Dec,1,Tue,,Guest Lecture TBD,,,,
 15,Dec,3,Thu,,Harish Ravichandrar,,,,P6 due
